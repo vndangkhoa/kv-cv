@@ -1,0 +1,19 @@
+{
+  "name": "khoa-vo-ai-creative-manager-portfolio-cv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "White A4 Printable Editorial Portfolio & Executive CV PDF for Vo Nguyen Dang Khoa (AI Creative Manager)",
+  "scripts": {
+    "assets": "python3 scripts/fetch-assets.py",
+    "strip": "node scripts/strip-images.mjs",
+    "deslop": "python3 /home/khoavo/.gemini/config/skills/slopmonster/tools/deslop.py src/portfolio.html && python3 /home/khoavo/.gemini/config/skills/slopmonster/tools/deslop.py src/it-portfolio.html",
+    "pdf": "node scripts/generate-pdf.mjs",
+    "verify": "bash scripts/verify-pdf.sh",
+    "build": "npm run pdf && npm run verify"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "sharp": "^0.34.5"
+  }
+}

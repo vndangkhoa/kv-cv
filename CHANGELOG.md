@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.2.0] - 2026-11-25
+
+### Added & Updated
+- **Dual-Phase White A4 Printable Portfolio & Executive CV PDFs (`cv/`)**:
+  - Published refreshed 8-page Creative Manager Portfolio & Executive CV PDF (`Khoa_Vo_Creative_AI_Lead_CV.pdf`), 6-page IT Systems, Embedded OS & Security Architect Portfolio & CV PDF (`Khoa_Vo_Security_Architect_CV.pdf`), and 14-page merged Full Portfolio PDF (`Khoa_Vo_Full_Portfolio_CV.pdf`).
+  - Replaced legacy `Ola`/`Stripper` highlights with the four live ecosystems: **KV-TrimUI & KV-OS** (`kvos.vndns.net`), **KV-Syno** (`syno.vndns.net`), **KV-TV Store** (`tv.vndns.net`), and **Viet+ / VietC** (`vietc.khoavo.myds.me`).
+  - Integrated the white A4 print HTML/PDF generator workspace under `cv/`.
+- **Native PDF Preview & No-Cache Delivery (`App.jsx`, `nginx.conf`)**:
+  - Upgraded the in-page CV modal (`App.jsx`) to embed the actual generated PDF (`<iframe>`) alongside direct Download PDF and Open in Tab actions with updated `Creative (8p)`, `IT (6p)`, and `Full (14p)` indicators.
+  - Updated Nginx configuration (`nginx.conf`) with `no-cache, must-revalidate` for `.pdf` routes so visitors always receive fresh CV builds.
+
+---
+
 ## [2.1.2] - 2026-11-03
 
 ### Added & Enhanced

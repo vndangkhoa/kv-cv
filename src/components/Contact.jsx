@@ -150,7 +150,7 @@ export default function Contact({ tab, onEasterEgg, onOpenPdf }) {
                     }`}
                   >
                     <Download size={14} />
-                    <span>Creative CV (1p PDF)</span>
+                    <span>Creative CV (8p PDF)</span>
                   </button>
 
                   <button
@@ -165,7 +165,7 @@ export default function Contact({ tab, onEasterEgg, onOpenPdf }) {
                     }`}
                   >
                     <Download size={14} />
-                    <span>Engineering CV (2p PDF)</span>
+                    <span>Engineering CV (6p PDF)</span>
                   </button>
                 </div>
               </div>
@@ -202,7 +202,7 @@ export default function Contact({ tab, onEasterEgg, onOpenPdf }) {
                         }}
                         className="text-white/70 hover:text-white transition-colors inline-block"
                       >
-                        Full Portfolio CV (3p)
+                        Full Portfolio CV (14p)
                       </a>
                     </li>
                   </ul>

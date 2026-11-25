@@ -1,0 +1,99 @@
+{
+  "source": "https://portfolio.khoavo.myds.me",
+  "scanned_date": "2026-11-25",
+  "counts": {
+    "posts_total": 77,
+    "posts_published": 55,
+    "posts_private": 22,
+    "pages": 2,
+    "media_items": 947
+  },
+  "categories": [
+    "AI generated",
+    "Video creation",
+    "Branding creation",
+    "Graphic Animation",
+    "3D animation & 3D",
+    "Ecom - Ecommerce",
+    "POSM",
+    "Docker compose",
+    "Uncategorized"
+  ],
+  "tags": [
+    "AI",
+    "AI Generate",
+    "ComfyUI",
+    "FLUX.3",
+    "LTX-2.5",
+    "MiniMax H3",
+    "Lora",
+    "stable diffusion",
+    "Kling ai",
+    "Higgsfield",
+    "Dream Machine",
+    "Music Video",
+    "TVC",
+    "video AI",
+    "Self-Hosted",
+    "branding",
+    "Google",
+    "Quilling paper"
+  ],
+  "curated_pillars": [
+    {
+      "pillar": "AI Production Systems & Self-Hosted Cinema",
+      "posts": [3691, 3547, 3531, 3556],
+      "highlights": [
+        "MV Pipeline Studio 2.0 (kv-ComfyUI-workflow-MV): 100% local AI Music Video studio on RTX 4060 Ti 16GB VRAM with FastAPI, Qwen 3.5 9B, Ace Step 1.5 XL SFT, MiniMax Music 3, FLUX.3 Klein Int8, MiniMax H3 fl2va Seamless Bridges, ComfyUI-H3-FaceRefine, and 4x RTX Tensor Core 1080p.",
+        "4 full-length AI Music Videos: HN02 (Hanoi 2002 9:16), DL5AM (Dalat 5AM 16:9), HA99 (Hoi An 1999 16:9), SG2AM (Saigon 2AM 16:9).",
+        "FASHION Pipeline: Ideas -> System Prompt Reverse-Engineering -> 12-Panel Storyboard Sheet -> Multi-look AI Fashion Video.",
+        "Pink Sword: AAA game boss-fight cinematic sequence preserving character, outfit, and weapon design continuity."
+      ]
+    },
+    {
+      "pillar": "AI Creative Leadership & Social Commerce (Phibious Vietnam)",
+      "posts": [3540],
+      "highlights": [
+        "Built local RTX 5090 Blackwell server (ComfyUI, FLUX, Ollama) and led 20+ cross-functional team.",
+        "GAM Esports activations for Esports World Cup 2026: GAM AR and 'GAM on High' stunt.",
+        "TikTok Affiliate channels (72 Phep The Thao, Mo Va Cheo, Rung Lai Mo Hop): 19% peak CTR, 4.77M VND weekly GMV sprint, 0% dead order rate."
+      ]
+    },
+    {
+      "pillar": "Commercial Brand Art Direction & AI TVCs",
+      "posts": [3464, 3445, 3427, 3271, 3276, 3264],
+      "highlights": [
+        "Fineline 2025 Product Launch: 'Effortless Confidence' platform, 'Scent of My Uni Life', 3 SKU directions (Deluxe Perfume, Extra Fresh, Pro-clean) + Kling AI video spots.",
+        "Skincare Apple-style commercial with Google Veo 3 structured JSON storyboard.",
+        "GRIMMA Electrical Outlet 15s single-prompt exploded 3D commercial.",
+        "Automotive & experimental AI TVCs using Stable Matrix, Kling AI, Higgsfield, Topaz AI Video, Premiere Pro."
+      ]
+    },
+    {
+      "pillar": "Visual Storytelling Philosophy & Precision Control",
+      "posts": [3507, 3494, 3452, 3410, 3396, 3330, 3324, 3282, 3251],
+      "highlights": [
+        "Looking Through Glass (Edward Hopper & Amili Huang inspiration): poetic scene-building vs sterile keyword lists.",
+        "FLUX.1.dev + Mflux i2i strength 0.60 -> 0.35 refinement for LoRA control.",
+        "Commercial studio portraits vs natural Kodak-grain editorial emotion."
+      ]
+    },
+    {
+      "pillar": "10-Year Commercial Heritage (FMCG, Luxury Publishing, Hospitality, Corporate)",
+      "posts": [2872, 2636, 2580, 2495, 2410, 2338, 2315, 2261, 2224, 2178, 2158, 2120, 863, 837, 744, 439, 407, 395, 108, 7],
+      "highlights": [
+        "P&G Southeast Asia (2020-2025): Hair Care eCommerce Design Lead across 6 SEA markets, modular system 3x faster, 200+ deliverables/quarter, P&G SEA Digital Awards Best Campaign 2024.",
+        "ASIAMARINE (2018-2020): Regional Head of Design, NAVIGATOR luxury yacht magazine Vol 1 & Vol 2 (120+ pages).",
+        "INN SaiGon (2019-2020): Production Creative Lead across 30+ accounts (The Running Bean, Nut Milk, Haan, BE AN), $200K quarterly budgets, -40% turnaround.",
+        "Le Meridien Saigon / Marriott & EMG (2017-2019): Run To Give 2018 (2,000+ runners), Chill Skybar, Skyxx 3D motion posters, Or.Club, PetroVietnam PCT, Adidas Sourcing, RMIT Honors."
+      ]
+    },
+    {
+      "pillar": "Creative Technologist & Self-Hosted Infrastructure",
+      "posts": [3593, 3566, 3243, 3215],
+      "highlights": [
+        "MV Pipeline Studio 2.0 (FastAPI + ComfyUI), KV Synology Apps (kv-synology + 43 MCP tools, kv-tube, kv-dl, kv-netflix), Ola Forensic Anti-Leak DRM, Stripper metadata sanitizer, KV Files PRO, SysVis.AI, Viet+ Rust Linux IME, KV-TrimUI 18-app ecosystem."
+      ]
+    }
+  ]
+}

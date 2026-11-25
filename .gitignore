@@ -4,3 +4,9 @@ dist/
 .env
 *.local
 backup/
+cv/node_modules/
+cv/output/
+cv/assets/images/
+cv/assets/fonts/
+cv/.impeccable/
+cv/Khoa_Vo_*.pdf
