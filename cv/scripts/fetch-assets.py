@@ -46,9 +46,6 @@ LOCAL_FILES = [
     ("ref-vu-tran.jpg", "/mnt/data/Projects/kv-cv/public/testimonials/vu-tran.webp", 450, 90),
     ("ref-dung-bui.jpg", "/mnt/data/Projects/kv-cv/public/testimonials/dung-bui.webp", 450, 90),
     ("eco-kvos-apps.jpg", "/mnt/data/Projects/kv-trimui/apps/website/public/images/kv-os/kvos_apps_v25.webp", 1200, 92),
-    ("it-kvos-home.jpg", "/mnt/data/Projects/kv-trimui/apps/website/public/images/kv-os/kvos_home_v25.webp", 1200, 92),
-    ("it-kvos-settings.jpg", "/mnt/data/Projects/kv-trimui/apps/website/public/images/kv-os/settings_light.png", 1200, 92),
-    ("it-kvos-portmaster.jpg", "/mnt/data/Projects/kv-trimui/apps/website/public/images/kv-os/tab_portmaster.png", 1200, 92),
 ]
 
 REMOTE_IMAGES = [
@@ -90,9 +87,6 @@ REMOTE_IMAGES = [
     ("marriott-rtg.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2018/09/screen-16-9_1080p_1920x1080px_1.webp", 1100, 88),
     ("petrovietnam-id.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2017/04/cip_mockup2.png", 1100, 88),
     ("emg-orclub-led.jpg", "https://vndangkhoa.wordpress.com/wp-content/uploads/2019/04/or.club_led_1920x1080.jpg", 1200, 90),
-    # IT Systems & Self-Hosted Infrastructure (WP Post #3593)
-    ("it-syno-dash.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/08/kv-synology-01-dashboard.png", 1200, 92),
-    ("it-kv-tube.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/08/kv-tube-01-home.png", 1200, 90),
 ]
 
 
@@ -242,16 +236,31 @@ def fetch_kv_tv_screenshot() -> None:
         print(f"[web]   {'eco-kv-tv.jpg':26s} {w:4d}x{h:<4d} ({sz/1024:6.1f} KB)")
 
 
+LIVE_IT_CAPTURES = {
+    "it-kvos-home.jpg",
+    "it-kvos-apps.jpg",
+    "it-kvos-settings.jpg",
+    "it-kvos-emu.jpg",
+    "it-syno-live.jpg",
+    "it-kv-tube-live.jpg",
+    "it-kv-tv-live.jpg",
+}
+
+
 def cleanup_stale_images() -> None:
     active = (
         {f for f, *_ in LOCAL_FILES}
         | {f for f, *_ in REMOTE_IMAGES}
         | {"grimma-exploded.jpg", "eco-kv-tv.jpg"}
+        | LIVE_IT_CAPTURES
     )
     for p in IMG_DIR.glob("*.jpg"):
         if p.name not in active:
             p.unlink()
             print(f"[clean] Removed unused image: {p.name}")
+    missing_live = sorted(f for f in LIVE_IT_CAPTURES if not (IMG_DIR / f).exists())
+    if missing_live:
+        print("[warn] Missing live/simulator IT captures (run scripts/capture-it-screenshots.mjs):", ", ".join(missing_live))
 
 
 def main() -> int:

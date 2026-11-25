@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.2.1] - 2026-11-25
+
+### Updated
+- **IT & Security Architect Portfolio PDF Live & Simulator Screenshots (`cv/`)**:
+  - Replaced all static/embedded IT application screenshots in `cv/src/it-portfolio.html` and `public/Khoa_Vo_Security_Architect_CV.pdf` (plus merged `public/Khoa_Vo_Full_Portfolio_CV.pdf`) with fresh captures from running runtimes and native emulators (`cv/scripts/capture-it-screenshots.mjs`).
+  - Added live KV-OS v2.5.35 WebUI Monolog views (Home, 24-App Launcher, 3-Level Settings Tree), a live native Rust `/dev/fb0` desktop simulator capture (`file-native` v1.4.1 on Smart Pro S), live `syno.vndns.net` 12-package catalog, live `KV-Tube` container UI, and live English `tv.vndns.net` v1.1.0 storefront.
+  - Updated `cv/scripts/fetch-assets.py` so static asset sync preserves live-captured IT screenshots and tuned `cv/src/it-styles.css` aspect framing on Pages 1, 4, and 5; left the 8-page Creative Manager CV (`Khoa_Vo_Creative_AI_Lead_CV.pdf`) untouched.
+
+---
+
 ## [2.2.0] - 2026-11-25
 
 ### Added & Updated
