@@ -13,7 +13,7 @@ Vo Nguyen Dang Khoa (Khoa Vo) is a hybrid Creative Leader and Systems/Full-Stack
 - **Email:** vonguyendangkhoa@gmail.com
 - **Phone:** +84 398 300 340
 - **Location:** Ho Chi Minh City, Vietnam
-- **Primary Website:** https://khoavo.vndns.net/
+- **Primary Website & CV:** https://cv.khoavo.vndns.net/
 - **LinkedIn:** https://www.linkedin.com/in/khoa-vo-76291236/
 - **GitHub:** https://github.com/vndangkhoa
 - **Synology Package Center:** https://syno.vndns.net/
