@@ -52,7 +52,7 @@ export const CREATIVE_DATA = {
       category: "AI Video Creation",
       image: "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/94afe9e65b1ceeee.jpg",
       description: "Creating Apple-style AI advert entirely from text prompt. Journey into AI video creation - ever wondered how a skincare commercial can be made entirely from a single structured prompt?",
-      link: "https://portfolio.khoavo.vndns.net/2025/07/31/%f0%9f%8c%b8%e2%9c%a8-behind-the-prompt-my-journey-into-ai-video-creation-%e2%9c%a8%f0%9f%8c%b8/",
+      link: "https://portfolio.khoavo.vndns.net/2025/07/31/behind-the-prompt-my-journey-into-ai-video-creation/",
       year: "2025"
     },
     {
@@ -61,7 +61,7 @@ export const CREATIVE_DATA = {
       category: "AI-Generated Branding",
       image: "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/img_0317.jpg",
       description: "Revolutionary approach to professional studio photography using AI. ComfyUI workflows with custom LoRA to generate studio-quality product and portrait images, reducing production costs by 70%.",
-      link: "https://portfolio.khoavo.vndns.net/2025/07/27/%F0%9F%A7%A0%F0%9F%93%B8-ai-studio-i-can-do-that-too/",
+      link: "https://portfolio.khoavo.vndns.net/2025/07/27/ai-studio-i-can-do-that-too/",
       year: "2025"
     },
     {
@@ -70,7 +70,7 @@ export const CREATIVE_DATA = {
       category: "AI Generated Art",
       image: "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/img_0327-1.png",
       description: "When people see your work, they don't ask what prompt you used. They ask: Why does this FEEL different? Exploring the emotional depth in AI-generated imagery.",
-      link: "https://portfolio.khoavo.vndns.net/2025/07/27/%e2%9c%a8-a-beautiful-photo-is-easy-a-photo-with-feeling-is-hard/",
+      link: "https://portfolio.khoavo.vndns.net/2025/07/27/a-beautiful-photo-is-easy-a-photo-with-feeling-is-hard/",
       year: "2025"
     },
     {

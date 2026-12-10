@@ -43,49 +43,49 @@ GOOGLE_FONTS_URL = (
 )
 
 LOCAL_FILES = [
-    ("ref-vu-tran.jpg", "/mnt/data/Projects/kv-cv/public/testimonials/vu-tran.webp", 450, 90),
-    ("ref-dung-bui.jpg", "/mnt/data/Projects/kv-cv/public/testimonials/dung-bui.webp", 450, 90),
-    ("eco-kvos-apps.jpg", "/mnt/data/Projects/kv-trimui/apps/website/public/images/kv-os/kvos_apps_v25.webp", 1200, 92),
+    ("ref-vu-tran.jpg", "/workspace/scratch/forgejo/kv-cv/public/testimonials/vu-tran.webp", 450, 90),
+    ("ref-dung-bui.jpg", "/workspace/scratch/forgejo/kv-cv/public/testimonials/dung-bui.webp", 450, 90),
+    ("eco-kvos-apps.jpg", "/workspace/scratch/forgejo/kv-trimui/apps/website/public/images/kv-os/kvos_apps_v25.webp", 1200, 92),
 ]
 
 REMOTE_IMAGES = [
     # Cover Monochrome Editorial Portrait (WP Media #3505, 1280x1280)
-    ("portrait-khoa.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/IMG_20250519_204742.jpg", 1280, 92),
+    ("portrait-khoa.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/IMG_20250519_204742.jpg", 1280, 92),
     # MV Pipeline Studio 2.0 (Post #3691)
-    ("mv-hero-cover.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/00_mv_studio_hero_cover.jpg", 1600, 88),
-    ("mv-ha99-lantern.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/HA99_scene_08_00001_.jpg", 1400, 88),
-    ("mv-char-linh.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/HN02_char_linh_sheet-1.jpg", 1400, 90),
-    ("mv-facerf-ha99.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/HA99_video08_facedetailer_comparison-1.png", 1400, 90, (0, 34, 1860, 540)),
-    ("mv-storyboard.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/15_standalone_storyboard_previz-1.png", 1200, 90, (395, 425, 1515, 1020)),
-    ("mv-18scenes.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/11/hn02_18_scenes_audit-1.jpg", 1400, 88),
+    ("mv-hero-cover.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/00_mv_studio_hero_cover.jpg", 1600, 88),
+    ("mv-ha99-lantern.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/HA99_scene_08_00001_.jpg", 1400, 88),
+    ("mv-char-linh.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/HN02_char_linh_sheet-1.jpg", 1400, 90),
+    ("mv-facerf-ha99.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/HA99_video08_facedetailer_comparison-1.png", 1400, 90, (0, 34, 1860, 540)),
+    ("mv-storyboard.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/15_standalone_storyboard_previz-1.png", 1200, 90, (395, 425, 1515, 1020)),
+    ("mv-18scenes.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/11/hn02_18_scenes_audit-1.jpg", 1400, 88),
     # FASHION Pipeline (Post #3531)
-    ("fashion-copilot-nodes.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/04/60b396eb-38dc-4c6f-a7aa-4eb44d7596fe.jpg", 1400, 92, (20, 45, 1695, 760)),
-    ("fashion-storyboard.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2026/04/Gemini_Generated_Image_vmk4e2vmk4e2vmk4-1-scaled.png", 1600, 90),
+    ("fashion-copilot-nodes.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/04/60b396eb-38dc-4c6f-a7aa-4eb44d7596fe.jpg", 1400, 92, (20, 45, 1695, 760)),
+    ("fashion-storyboard.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/04/Gemini_Generated_Image_vmk4e2vmk4e2vmk4-1-scaled.png", 1600, 90),
     # Commercial Brand Direction & AI Pre-Viz (Posts #3464, #3445, #3410, #3271)
-    ("fineline-red.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/Delux-Perfume_red.png", 1100, 90),
-    ("fineline-gold-wide.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/17549252309598257740887882782699.png", 1200, 90),
-    ("fineline-deck-personas.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/17549252319971454141934376409580.png", 1200, 90, (15, 25, 1545, 785)),
-    ("fineline-deck-skus.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/17549252347915231476279596503792.png", 1200, 92, (395, 255, 1530, 775)),
-    ("ai-studio-editorial.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/img_0317.jpg", 900, 90),
-    ("ai-studio-full.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/img_0314.png", 900, 90),
-    ("ai-studio-profile.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/img_0315.png", 900, 90),
-    ("veo3-skincare-hero.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/1a805a95-18b2-4440-8441-682df67d52804266246187775806008.jpeg", 1200, 90),
-    ("veo3-bubbles.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/1b9812350a60e3f05810606057433798472-1024x576.jpg", 1100, 88),
-    ("auto-bronze.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/2025-07-04_13-44-08-dreamshaperXL_v21TurboDPMSDE-605359190-min.png", 1000, 90),
+    ("fineline-red.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/Delux-Perfume_red.png", 1100, 90),
+    ("fineline-gold-wide.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/17549252309598257740887882782699.png", 1200, 90),
+    ("fineline-deck-personas.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/17549252319971454141934376409580.png", 1200, 90, (15, 25, 1545, 785)),
+    ("fineline-deck-skus.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/17549252347915231476279596503792.png", 1200, 92, (395, 255, 1530, 775)),
+    ("ai-studio-editorial.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/img_0317.jpg", 900, 90),
+    ("ai-studio-full.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/img_0314.png", 900, 90),
+    ("ai-studio-profile.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/img_0315.png", 900, 90),
+    ("veo3-skincare-hero.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/1a805a95-18b2-4440-8441-682df67d52804266246187775806008.jpeg", 1200, 90),
+    ("veo3-bubbles.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/1b9812350a60e3f05810606057433798472-1024x576.jpg", 1100, 88),
+    ("auto-bronze.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/2025-07-04_13-44-08-dreamshaperXL_v21TurboDPMSDE-605359190-min.png", 1000, 90),
     # Creative Standards & Team SOP (Posts #3507, #3494)
-    ("hopper-glass-night.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/a006afe1180b94a3-1-1024x559.png", 1200, 90),
-    ("hopper-rain-square.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/1fde9344d4058497.png", 1024, 90),
-    ("flux-lora-sop-ui.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/08/537738924_24322563570763889_7352255525543091323_n.jpg", 1200, 92, (1025, 680, 2038, 1212)),
+    ("hopper-glass-night.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/a006afe1180b94a3-1-1024x559.png", 1200, 90),
+    ("hopper-rain-square.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/1fde9344d4058497.png", 1024, 90),
+    ("flux-lora-sop-ui.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/537738924_24322563570763889_7352255525543091323_n.jpg", 1200, 92, (1025, 680, 2038, 1212)),
     # Heritage Commercial Track Record (2017-2025)
-    ("pg-ecom-1.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2021/04/cpas_haircare_12.12_.webp", 1000, 88),
+    ("pg-ecom-1.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2021/04/cpas_haircare_12.12_.webp", 1000, 88),
     ("pg-ecom-2.jpg", "https://vndangkhoa.wordpress.com/wp-content/uploads/2021/06/cpas_haircare_12.12_2.jpg?w=1024", 1000, 88),
     ("pg-ecom-3.jpg", "https://vndangkhoa.wordpress.com/wp-content/uploads/2021/06/cpas_haircare_12.12_3.jpg?w=1024", 1000, 88),
-    ("navigator-vol1.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2020/10/navigator-vol1_page_001.webp", 1000, 90),
-    ("navigator-vol2.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2021/02/navigator-vol2_page_001.webp", 900, 88),
+    ("navigator-vol1.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2020/10/navigator-vol1_page_001.webp", 1000, 90),
+    ("navigator-vol2.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2021/02/navigator-vol2_page_001.webp", 900, 88),
     ("inn-production-brief.jpg", "https://vndangkhoa.wordpress.com/wp-content/uploads/2020/05/creative-production-brief_nhacc83n-chai-nut-milks-12.04_page_1.jpg", 1100, 92, (85, 35, 1570, 1730)),
-    ("inn-nutmilk.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2020/05/94247423_1438688229636690_2263489318800588800_o.jpg", 900, 88),
-    ("marriott-rtg.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2018/09/screen-16-9_1080p_1920x1080px_1.webp", 1100, 88),
-    ("petrovietnam-id.jpg", "https://portfolio.khoavo.myds.me/wp-content/uploads/2017/04/cip_mockup2.png", 1100, 88),
+    ("inn-nutmilk.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2020/05/94247423_1438688229636690_2263489318800588800_o.jpg", 900, 88),
+    ("marriott-rtg.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2018/09/screen-16-9_1080p_1920x1080px_1.webp", 1100, 88),
+    ("petrovietnam-id.jpg", "https://portfolio.khoavo.vndns.net/wp-content/uploads/2017/04/cip_mockup2.png", 1100, 88),
     ("emg-orclub-led.jpg", "https://vndangkhoa.wordpress.com/wp-content/uploads/2019/04/or.club_led_1920x1080.jpg", 1200, 90),
 ]
 
@@ -184,7 +184,7 @@ def fetch_images(session: requests.Session) -> list[str]:
 
 def fetch_grimma_exploded(session: requests.Session) -> None:
     """Extract clean t=4.0s exploded 3D cutaway from GRIMMA TVC clip (no AI text callouts)."""
-    url = "https://portfolio.khoavo.myds.me/wp-content/uploads/2025/07/0fc6b5b9d5dd678d.mp4"
+    url = "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/07/0fc6b5b9d5dd678d.mp4"
     dest = IMG_DIR / "grimma-exploded.jpg"
     r = session.get(url, headers=HEADERS, timeout=30)
     r.raise_for_status()
