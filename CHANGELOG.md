@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.3.0] - 2026-12-10
+
+### Added & Updated
+- **New 12-Spread 16:9 Behance Creative Portfolio PDF (`public/Khoa_Vo_Creative_AI_Lead_CV.pdf`)**:
+  - Replaced the legacy 8-page portrait Creative PDF (6.1 MB) with the new 12-spread obsidian-noir 16:9 Behance monograph showcasing AI Creative Lead & Manager leadership, local GPU pipelines (MV Pipeline Studio 2.0, FASHION 12-panel lookbook, Fineline 2025, GAM Esports), and multi-device flagship ecosystems (`syno.vndns.net`, `bb.vndns.net`, `vietc.khoavo.myds.me`, `t.khoavo.vndns.net`).
+  - Compressed with Ghostscript sRGB & FastWebView linearization down to **1.2 MB** (83% smaller than raw print) for instant loading on slow connections in Vietnam.
+  - Added companion 1-page A4 ATS resume (`public/Khoa_Vo_AI_Creative_Manager_CV_ATS.pdf`, 76 KB FastWebView).
+- **Lightweight IT & Full Dual-Track PDFs + Streaming (`nginx.conf`, `src/App.jsx`)**:
+  - Compressed `Khoa_Vo_Security_Architect_CV.pdf` (1.9 MB -> 496 KB) and rebuilt merged 18-page `Khoa_Vo_Full_Portfolio_CV.pdf` (7.8 MB -> 1.7 MB).
+  - Updated in-app PDF preview modal badges (`Creative (12p)`, `IT (6p)`, `Full (18p)`) and enabled explicit `Accept-Ranges: bytes` header for `.pdf` routes in `nginx.conf`.
+
+---
+
 ## [2.2.1] - 2026-11-25
 
 ### Updated

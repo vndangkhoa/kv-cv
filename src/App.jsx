@@ -127,8 +127,8 @@ export default function App() {
                   </span>
                   <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-white/70 font-mono shrink-0">
                     {pdfMode === 'it' && '6p · White A4 Print'}
-                    {pdfMode === 'design' && '8p · White A4 Print'}
-                    {pdfMode === 'all' && '14p · White A4 Print'}
+                    {pdfMode === 'design' && '12p · 16:9 Behance'}
+                    {pdfMode === 'all' && '18p · Dual-Track'}
                   </span>
                 </div>
 
@@ -156,7 +156,7 @@ export default function App() {
                   >
                     <Palette size={12} />
                     <span>Creative</span>
-                    <span className="text-[9px] opacity-70 hidden sm:inline">(8p)</span>
+                    <span className="text-[9px] opacity-70 hidden sm:inline">(12p)</span>
                   </button>
                   <button
                     onClick={() => setPdfMode('it')}
@@ -180,7 +180,7 @@ export default function App() {
                   >
                     <Layers size={12} />
                     <span>Full</span>
-                    <span className="text-[9px] opacity-70 hidden sm:inline">(14p)</span>
+                    <span className="text-[9px] opacity-70 hidden sm:inline">(18p)</span>
                   </button>
                 </div>
 
