@@ -1,3 +1,5 @@
+export const PDF_CACHE_VERSION = '2.3.1';
+
 export const PERSONAL_INFO = {
   name: "Vo Nguyen Dang Khoa",
   shortName: "Khoa Vo",
@@ -41,8 +43,8 @@ export const exportPdfDirectly = async (
     if (onProgress) onProgress(true, 'Downloading PDF...');
     document.title = title;
 
-    const pdfUrl = `/${filename}`;
-    const headCheck = await fetch(pdfUrl, { method: 'HEAD' });
+    const pdfUrl = `/${filename}?v=${PDF_CACHE_VERSION}`;
+    const headCheck = await fetch(pdfUrl, { method: 'HEAD', cache: 'no-cache' });
 
     if (headCheck.ok) {
       const link = document.createElement('a');

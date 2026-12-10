@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import EasterEgg from './components/EasterEgg';
 import PrintPortfolio from './components/PrintPortfolio';
 import LiquidLanding from './components/liquid/LiquidLanding';
-import { exportPdfDirectly } from './data/personal';
+import { exportPdfDirectly, PDF_CACHE_VERSION } from './data/personal';
 import { Download, ExternalLink, X, Palette, Shield, Layers } from 'lucide-react';
 import './print.css';
 
@@ -53,6 +53,8 @@ export default function App() {
       : pdfMode === 'it'
       ? 'Khoa_Vo_Security_Architect_CV.pdf'
       : 'Khoa_Vo_Full_Portfolio_CV.pdf';
+
+  const activePdfUrl = `/${activePdfFilename}?v=${PDF_CACHE_VERSION}`;
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', 'dark');
@@ -196,7 +198,7 @@ export default function App() {
                     <span>{pdfStatusText || (isGeneratingPdf ? 'Downloading...' : 'Download PDF')}</span>
                   </button>
                   <a
-                    href={`/${activePdfFilename}`}
+                    href={activePdfUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="liquid-glass hover:bg-white/10 active:scale-95 text-white/90 hover:text-white text-[11px] sm:text-xs font-mono font-bold py-1.5 sm:py-2 px-2.5 sm:px-3.5 rounded-full transition-all border border-white/15 flex items-center gap-1.5 shrink-0"
@@ -219,8 +221,8 @@ export default function App() {
           {/* Native Embedded PDF Preview */}
           <div className="flex-1 min-h-0 bg-[#141519] flex flex-col">
             <iframe
-              key={activePdfFilename}
-              src={`/${activePdfFilename}#view=FitH`}
+              key={activePdfUrl}
+              src={`${activePdfUrl}#view=FitH`}
               title={activePdfFilename}
               className="w-full h-full border-0 flex-1 bg-[#141519]"
             />

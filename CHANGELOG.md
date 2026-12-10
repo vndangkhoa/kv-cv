@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.3.1] - 2026-12-10
+
+### Fixed
+- **PDF Cache-Busting (`src/App.jsx`, `src/data/personal.js`)**:
+  - Appended `?v=2.3.1` (`PDF_CACHE_VERSION`) to embedded PDF `<iframe>`, Open-in-Tab `<a>`, and direct download `fetch()` URLs so returning visitors bypass the 7-day Nginx `.pdf` cache automatically after releases.
+
+---
+
 ## [2.3.0] - 2026-12-10
 
 ### Added & Updated
