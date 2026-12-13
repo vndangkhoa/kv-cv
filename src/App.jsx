@@ -3,7 +3,7 @@ import EasterEgg from './components/EasterEgg';
 import PrintPortfolio from './components/PrintPortfolio';
 import LiquidLanding from './components/liquid/LiquidLanding';
 import { exportPdfDirectly, PDF_CACHE_VERSION } from './data/personal';
-import { Download, ExternalLink, X, Palette, Shield, Layers } from 'lucide-react';
+import { Download, ExternalLink, X, Palette, Printer, Shield, Layers } from 'lucide-react';
 import './print.css';
 
 export default function App() {
@@ -39,6 +39,7 @@ export default function App() {
       const params = new URLSearchParams(window.location.search);
       const modeParam = params.get('mode');
       if (modeParam === 'it' || modeParam === 'dev' || modeParam === 'security') return 'it';
+      if (modeParam === 'print' || modeParam === 'white') return 'print';
       if (modeParam === 'design' || modeParam === 'creative') return 'design';
       if (modeParam === 'all' || modeParam === 'full') return 'all';
     }
@@ -50,6 +51,8 @@ export default function App() {
   const activePdfFilename =
     pdfMode === 'design'
       ? 'Khoa_Vo_Creative_AI_Lead_CV.pdf'
+      : pdfMode === 'print'
+      ? 'Khoa_Vo_Creative_AI_Lead_CV_Print.pdf'
       : pdfMode === 'it'
       ? 'Khoa_Vo_Security_Architect_CV.pdf'
       : 'Khoa_Vo_Full_Portfolio_CV.pdf';
@@ -88,6 +91,8 @@ export default function App() {
     const title =
       pdfMode === 'design'
         ? 'Khoa Vo - AI Creative Manager Portfolio & CV'
+        : pdfMode === 'print'
+        ? 'Khoa Vo - AI Creative Manager Portfolio & CV (Print Edition)'
         : pdfMode === 'all'
         ? 'Khoa Vo - Full Portfolio CV'
         : 'Khoa Vo - IT Systems & Security Architect Portfolio CV';
@@ -125,11 +130,13 @@ export default function App() {
                   <span className="font-mono font-bold text-xs sm:text-sm text-white truncate tracking-wide">
                     {pdfMode === 'it' && 'IT SYSTEMS & SECURITY PORTFOLIO CV'}
                     {pdfMode === 'design' && 'CREATIVE MANAGER & AI PORTFOLIO CV'}
+                    {pdfMode === 'print' && 'CREATIVE PORTFOLIO CV · PRINT EDITION'}
                     {pdfMode === 'all' && 'FULL DUAL-TRACK PORTFOLIO CV'}
                   </span>
                   <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-white/70 font-mono shrink-0">
                     {pdfMode === 'it' && '6p · White A4 Print'}
                     {pdfMode === 'design' && '12p · 16:9 Behance'}
+                    {pdfMode === 'print' && '12p · White Paper Print'}
                     {pdfMode === 'all' && '18p · Dual-Track'}
                   </span>
                 </div>
@@ -159,6 +166,19 @@ export default function App() {
                     <Palette size={12} />
                     <span>Creative</span>
                     <span className="text-[9px] opacity-70 hidden sm:inline">(12p)</span>
+                  </button>
+                  <button
+                    onClick={() => setPdfMode('print')}
+                    className={`px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-mono font-bold transition-all cursor-pointer flex items-center gap-1.5 ${
+                      pdfMode === 'print'
+                        ? 'bg-white text-black shadow-md'
+                        : 'text-white/70 hover:text-white'
+                    }`}
+                    title="Ink-saving white paper edition for laser & office printing"
+                  >
+                    <Printer size={12} />
+                    <span>Print</span>
+                    <span className="text-[9px] opacity-70 hidden sm:inline">(White)</span>
                   </button>
                   <button
                     onClick={() => setPdfMode('it')}

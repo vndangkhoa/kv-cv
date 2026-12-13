@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.3.2] - 2026-12-13
+
+### Added
+- **Ink-Saving White Paper Print Edition (`public/Khoa_Vo_Creative_AI_Lead_CV_Print.pdf`, `src/App.jsx`, `src/data/personal.js`)**:
+  - Added `Print (White)` switcher button (with `Printer` icon and `?mode=print` URL support) inside the CV preview modal to view or directly download the 12-spread pure-white Gallery Paper Print Edition (150 DPI, 2.31 MB FastWebView).
+  - Bumped `PDF_CACHE_VERSION` to `2.3.2` for instant browser cache refresh.
+
+---
+
 ## [2.3.1] - 2026-12-10
 
 ### Fixed

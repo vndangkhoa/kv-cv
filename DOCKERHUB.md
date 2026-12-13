@@ -74,8 +74,9 @@ docker compose up -d
 
 | Tag | Target Release | Status |
 | :--- | :--- | :--- |
-| `latest` | Points to the latest stable release (`2.3.1`) | Active |
-| `2.3.1` | v2.3.1 (Versioned PDF URL cache-busting `?v=2.3.1` for iframe, tab open & download) | Current |
+| `latest` | Points to the latest stable release (`2.3.2`) | Active |
+| `2.3.2` | v2.3.2 (Added `Print (White)` 12p Gallery Paper PDF switcher & direct download) | Current |
+| `2.3.1` | v2.3.1 (Versioned PDF URL cache-busting `?v=2.3.1` for iframe, tab open & download) | Stable |
 | `2.3.0` | v2.3.0 (12-spread 16:9 Behance Creative Portfolio PDF, 1.2 MB FastWebView + compressed IT & Full PDFs) | Stable |
 | `2.2.1` | v2.2.1 (Live web runtime & Rust `/dev/fb0` simulator screenshots in 6p IT/Security Architect PDF) | Stable |
 | `2.2.0` | v2.2.0 (8p Creative & 6p IT White A4 Printable PDFs + Native PDF Viewer) | Stable |

@@ -1,4 +1,4 @@
-export const PDF_CACHE_VERSION = '2.3.1';
+export const PDF_CACHE_VERSION = '2.3.2';
 
 export const PERSONAL_INFO = {
   name: "Vo Nguyen Dang Khoa",
@@ -31,6 +31,8 @@ export const exportPdfDirectly = async (
   let filename = "Khoa_Vo_Security_Architect_CV.pdf";
   if (mode === 'design' || mode === 'creative') {
     filename = "Khoa_Vo_Creative_AI_Lead_CV.pdf";
+  } else if (mode === 'print' || mode === 'white') {
+    filename = "Khoa_Vo_Creative_AI_Lead_CV_Print.pdf";
   } else if (mode === 'all') {
     filename = "Khoa_Vo_Full_Portfolio_CV.pdf";
   } else if (typeof options === 'object' && options?.filename) {
