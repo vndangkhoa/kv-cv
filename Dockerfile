@@ -1,5 +1,5 @@
-# Stage 1: Build the Vite React application
-FROM node:22-alpine AS builder
+# Stage 1: Build the Vite React application (always native on BUILDPLATFORM for instant multi-arch builds)
+FROM --platform=$BUILDPLATFORM node:22-alpine AS builder
 
 WORKDIR /app
 
