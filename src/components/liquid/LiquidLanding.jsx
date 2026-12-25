@@ -25,6 +25,7 @@ const MARQUEE_ITEMS_DEV = [
   'Rust & Go Microservices',
   'Next.js 15 & React 19',
   'Embedded Linux (/dev/fb0)',
+  'BlackBerry 10 & K3s Bridges',
   'Cryptographic Controls (Ed25519)',
   'Docker & CI/CD Pipelines',
   'Synology DSM SPK Ecosystem',
@@ -85,7 +86,7 @@ export default function LiquidLanding({
       {/* Section 4: Selected Works & Real Repos */}
       <Projects tab={tab} onTabChange={setTab} />
 
-      {/* Section 5: Real-World Ecosystem Reviews & Telemetry (syno.vndns.net & trimui.vndns.net) */}
+      {/* Section 5: Real-World Ecosystem Reviews & Telemetry (syno.vndns.net, kvos.vndns.net & bb.vndns.net) */}
       <EcosystemReviewsSection tab={tab} />
 
       {/* Section 7: Career Journey */}

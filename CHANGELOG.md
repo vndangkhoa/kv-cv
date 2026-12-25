@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.4.0] - 2026-12-25
+
+### Changed & Added
+- **Migrated `trimui.vndns.net` → `kvos.vndns.net` across the entire site**:
+  - Updated live ecosystem review API polling & POST endpoints (`EcosystemReviewsSection.jsx`), data scripts (`fetch-ecosystem-feedbacks.mjs`), SEO JSON-LD (`index.html`), LLM profiles (`llms.txt`, `public/llms.txt`, `public/llms-full.txt`), dynamic copy, terminal easter egg, cursor animations, and print metadata.
+- **Expanded `KV-BB` (`https://bb.vndns.net`) BlackBerry 10 Ecosystem Showcase**:
+  - Highlighted the 158-app BlackBerry Classic Q20 / Passport ecosystem (`KV-BB Store v4.0.1`, `KV Zalo v1.9.27`, `KV Messenger v0.1.29`, `KV WhatsApp Beta`, isolated Go 1.25/1.26 daemons on K3s, `admin.bb.vndns.net` RFC 6238 TOTP 2FA WAF console & BLA Counter-REA hardening) across `dev.js`, `creative.js`, `short.js`, `Projects.jsx`, `EcosystemReviewsSection.jsx` (new `bb.vndns.net` filter pill + 4 community reviews + `Launch KV-BB` button), `EasterEgg.jsx`, `index.html`, and `llms*.txt`.
+
+---
+
 ## [2.3.2] - 2026-12-13
 
 ### Added

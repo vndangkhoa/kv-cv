@@ -3,9 +3,14 @@ export const IT_DATA = {
   summary: "Security-minded systems and solutions engineer with 9+ years in technology and 4+ years designing security controls into production systems from the ground up: cryptographic licensing (Ed25519), forensic anti-leak DRM (ola), 2FA/TOTP authentication, directory-traversal sandboxing (dunce), and supply-chain verification (GnuPG). Combines hands-on low-level systems engineering (Rust, Go) with enterprise digital asset governance across Southeast Asia (Procter & Gamble).",
   journey: [
     {
+      month: "DEC '26",
+      title: "KV-BB BlackBerry 10 Ecosystem (bb.vndns.net)",
+      description: "Revived the BlackBerry Classic Q20 & Passport with 158 hardware-tuned BB10 apps (native API 18 / DEX 035), Node.js 22 Store & TLS/Media Bridge, isolated Go 1.25/1.26 Zalo, Messenger & WhatsApp daemons on K3s, and RFC 6238 TOTP 2FA WAF console (admin.bb.vndns.net)."
+    },
+    {
       month: "2026",
-      title: "KV-TrimUI 18-App Handheld Ecosystem",
-      description: "Architected 18 native Rust (/dev/fb0 60 FPS) & hybrid apps across 6 handheld Linux/Android OS distributions with dual-arch static Musl toolchains and 1-Click Web Installer (trimui.vndns.net)."
+      title: "KV-OS & KV-TrimUI Handheld Ecosystem",
+      description: "Architected 18 native Rust (/dev/fb0 60 FPS) & hybrid apps across 6 handheld Linux/Android OS distributions with dual-arch static Musl toolchains and 1-Click Web Installer (kvos.vndns.net)."
     },
     {
       month: "late '25",
@@ -55,6 +60,13 @@ export const IT_DATA = {
   },
   projects: [
     {
+      name: "kv-bb",
+      description: "BlackBerry 10 App Store & Messaging Bridge (bb.vndns.net) — 158 hardware-tuned BB10 apps (API 18 / DEX 035, 720×720 OLED + BlackBerry Hub), Node.js 22 Gateway, isolated Go 1.25/1.26 Zalo, Messenger & WhatsApp daemons on K3s, BLA Counter-REA hardening, and TOTP 2FA WAF console (admin.bb.vndns.net).",
+      tech: ["Node.js 22", "Go 1.26", "Android API 18", "Kubernetes (K3s)", "TOTP 2FA / WAF", "WebSockets / E2EE"],
+      github: "https://github.com/vndangkhoa/kv-bb",
+      live: "https://bb.vndns.net"
+    },
+    {
       name: "ola",
       description: "Forensic Anti-Leak DRM Video Review Platform — Dynamic moving watermark overlay (IP, user ID, timestamp), automated screen-recording/DevTools inspection blanking traps, and zero-port P2P WebSockets.",
       tech: ["Go", "React 18", "Synology SPK", "DRM / Watermarking", "P2P WebSockets", "SQLite WAL"],
@@ -74,7 +86,7 @@ export const IT_DATA = {
     },
     {
       name: "kv-trimui",
-      description: "Embedded Linux Hardening & 18-App Suite — Pure Rust 60 FPS /dev/fb0 framebuffer engine (<900KB RAM), dual-arch static Musl toolchains (aarch64 & armv7l) across 6 handheld OS distributions, and kv-server Zero-Trust Tunnels.",
+      description: "KV-OS Embedded Linux Hardening & 18-App Suite (kvos.vndns.net) — Pure Rust 60 FPS /dev/fb0 framebuffer engine (<900KB RAM), dual-arch static Musl toolchains (aarch64 & armv7l) across 6 handheld OS distributions, and kv-server Zero-Trust Tunnels.",
       tech: ["Rust 1.85+", "Static Musl", "Linux Evdev", "Cloudflare Zero-Trust", "Framebuffer /dev/fb0"],
       github: "https://git.khoavo.myds.me/vndangkhoa/kv-trimui"
     },
@@ -151,7 +163,7 @@ export const IT_DATA = {
       company: "KV Self-Hosted Labs & Security Ecosystem",
       period: "2023 - Present",
       highlights: [
-        "Architected and deployed secure self-hosted platforms serving 7+ production packages, integrating GnuPG supply chain signing, Argon2id/TOTP identity verification, and Ed25519 asymmetric cryptographic licensing",
+        "Architected and deployed secure self-hosted platforms including KV-BB (bb.vndns.net, 158 BB10 apps on K3s with BLA Counter-REA hardening & TOTP 2FA WAF console), KV-OS (kvos.vndns.net), and 7+ Synology SPK packages with GnuPG signing and Ed25519 licensing",
         "Engineered forensic anti-leak DRM (ola) with dynamic moving watermarks and automated playback blanking traps upon screen capture or DevTools inspection",
         "Formulated conceptual and logical security architectures for distributed microservices, evaluating non-normative flows and implementing compensating controls for resource-constrained edge environments",
         "Maintained 99.9% availability across self-hosted infrastructure with automated wildcard SSL rotation, Cloudflare Zero-Trust tunnels, and Btrfs snapshot replication"
@@ -180,11 +192,12 @@ export const IT_DATA = {
     },
     {
       role: "Creator & Maintainer",
-      company: "VietC & KV-TrimUI Open Source",
+      company: "KV-BB, KV-OS & VietC Open Source",
       period: "2024 - Present",
       highlights: [
+        "Built KV-BB (bb.vndns.net) reviving BlackBerry Classic Q20 & Passport with 158 native API 18 / DEX 035 apps, isolated Go 1.25/1.26 Zalo, Messenger & WhatsApp daemons on K3s, and privacy-safe [REDACTED] logging",
         "Built memory-safe Rust Linux IME (vietc) with direct kernel /dev/uinput and /dev/input/by-path isolation, eliminating keystroke sniffing and duplicate injection (<10MB RAM rootless daemon)",
-        "Engineered KV-TrimUI 18-app suite with dual-arch static Musl cross-compilation across 6 handheld OS distributions, overcoming legacy GLIBC vulnerabilities as a platform compensating control",
+        "Engineered KV-OS / KV-TrimUI 18-app suite (kvos.vndns.net) with dual-arch static Musl cross-compilation across 6 handheld OS distributions, overcoming legacy GLIBC vulnerabilities as a platform compensating control",
         "Integrated Cloudflare Zero-Trust Tunnels (cloudflared) and token-based HTTP authentication in kv-server, eliminating firewall port forwarding"
       ]
     }

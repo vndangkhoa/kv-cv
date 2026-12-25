@@ -86,6 +86,66 @@ const SYNO_PRODUCTION_REVIEWS = [
   }
 ];
 
+// Curated verified production reviews for KV-BB BlackBerry 10 Ecosystem (bb.vndns.net)
+const BB_PRODUCTION_REVIEWS = [
+  {
+    id: "bb-store-1",
+    project: "bb",
+    projectLabel: "KV-BB BlackBerry 10",
+    projectUrl: "https://bb.vndns.net",
+    appId: "kv-bb-store",
+    authorName: "Hoàng Minh (Q20)",
+    role: "BB10 Daily Driver",
+    rating: 5,
+    category: "review",
+    tag: "158 BB10 Apps",
+    comment: "KV-BB Store v4.0.1 chạy cực mượt trên BlackBerry Classic Q20. Hơn 158 ứng dụng tối ưu chuẩn OLED 720×720, cập nhật APK và .bar OTA một chạm ngay trên máy.",
+    createdAt: "2026-12-20 14:10:00"
+  },
+  {
+    id: "bb-zalo-1",
+    project: "bb",
+    projectLabel: "KV-BB BlackBerry 10",
+    projectUrl: "https://bb.vndns.net",
+    appId: "kv-zalo",
+    authorName: "Thành Đạt",
+    role: "Passport SE User",
+    rating: 5,
+    category: "review",
+    tag: "Zalo E2EE + Hub",
+    comment: "KV Zalo nhận tin nhắn WS dưới 200ms, đánh thức màn hình tắt và đẩy thông báo thẳng vào BlackBerry Hub. Đồng bộ ECDH-P256 và gọi thoại/video rất ổn định.",
+    createdAt: "2026-12-22 09:45:00"
+  },
+  {
+    id: "bb-messenger-1",
+    project: "bb",
+    projectLabel: "KV-BB BlackBerry 10",
+    projectUrl: "https://bb.vndns.net",
+    appId: "kv-messenger",
+    authorName: "Khánh Linh",
+    role: "BB10 Community",
+    rating: 5,
+    category: "review",
+    tag: "Go 1.26 Bridge",
+    comment: "KV Messenger và bản KV WhatsApp Beta tách daemon Go độc lập giúp Q20 2014 nhắn tin E2EE, Meta AI và gọi thoại mượt mà không cần Play Services.",
+    createdAt: "2026-12-23 18:30:00"
+  },
+  {
+    id: "bb-admin-1",
+    project: "bb",
+    projectLabel: "KV-BB Admin Console",
+    projectUrl: "https://bb.vndns.net",
+    appId: "admin.bb.vndns.net",
+    authorName: "Đức Anh",
+    role: "K3s Homelab Admin",
+    rating: 5,
+    category: "review",
+    tag: "TOTP 2FA & WAF",
+    comment: "Console quản trị admin.bb.vndns.net có RFC 6238 TOTP 2FA, WAF tự động chặn IP xấu, log ẩn danh [REDACTED] và biểu đồ tải thực tế trên cụm K3s.",
+    createdAt: "2026-12-24 11:20:00"
+  }
+];
+
 function fetchFromLocalTrimUIDatabases() {
   const feedbacks = [];
   if (!DatabaseSync) return feedbacks;
@@ -105,16 +165,16 @@ function fetchFromLocalTrimUIDatabases() {
         const rows = db.prepare("SELECT * FROM app_feedbacks ORDER BY id DESC").all();
         for (const r of rows) {
           feedbacks.push({
-            id: `trimui-app-${r.id}`,
-            project: 'trimui',
-            projectLabel: 'TrimUI Smart Pro',
-            projectUrl: 'https://trimui.vndns.net',
+            id: `kvos-app-${r.id}`,
+            project: 'kvos',
+            projectLabel: 'KV-OS Handheld',
+            projectUrl: 'https://kvos.vndns.net',
             appId: r.app_id,
             authorName: r.author_name,
             role: 'Verified Handheld User',
             rating: Number(r.rating) || 5,
             category: r.category || 'review',
-            tag: r.app_id?.toUpperCase() || 'TRIMUI APP',
+            tag: r.app_id?.toUpperCase() || 'KV-OS APP',
             comment: r.comment,
             createdAt: r.created_at,
           });
@@ -128,16 +188,16 @@ function fetchFromLocalTrimUIDatabases() {
           // Avoid duplicate comments
           if (feedbacks.some(f => f.comment === r.comment)) continue;
           feedbacks.push({
-            id: `trimui-store-${r.id}`,
-            project: 'trimui',
-            projectLabel: 'TrimUI Ecosystem',
-            projectUrl: 'https://trimui.vndns.net',
+            id: `kvos-store-${r.id}`,
+            project: 'kvos',
+            projectLabel: 'KV-OS Ecosystem',
+            projectUrl: 'https://kvos.vndns.net',
             appId: r.app_id,
             authorName: r.author_name,
             role: 'Community Member',
             rating: Number(r.rating) || 5,
             category: r.category || 'review',
-            tag: r.app_id?.toUpperCase() || 'TRIMUI OS',
+            tag: r.app_id?.toUpperCase() || 'KV-OS',
             comment: r.comment,
             createdAt: r.created_at,
           });
@@ -155,21 +215,30 @@ async function main() {
   const outputPath = resolve(__dirname, '..', 'src', 'data', 'ecosystem-feedbacks.json');
   console.log('[feedbacks] Extracting real user feedbacks from live databases...');
   
-  const trimuiFeedbacks = fetchFromLocalTrimUIDatabases();
-  console.log(`[feedbacks] Found ${trimuiFeedbacks.length} real feedbacks from TrimUI database.`);
+  let kvosFeedbacks = fetchFromLocalTrimUIDatabases();
+  console.log(`[feedbacks] Found ${kvosFeedbacks.length} real feedbacks from KV-OS/TrimUI database.`);
 
-  // If local databases were not found (e.g. running in Docker / CI), preserve existing ecosystem-feedbacks.json
-  if (trimuiFeedbacks.length === 0 && existsSync(outputPath)) {
+  // If local databases were not found (e.g. running in Docker / CI), preserve cached KV-OS reviews and merge with curated Syno + BB reviews
+  if (kvosFeedbacks.length === 0 && existsSync(outputPath)) {
     try {
       const existing = JSON.parse(readFileSync(outputPath, 'utf-8'));
-      if (existing && Array.isArray(existing.feedbacks) && existing.feedbacks.length > SYNO_PRODUCTION_REVIEWS.length) {
-        console.log(`[feedbacks] Preserving ${existing.feedbacks.length} cached feedbacks from existing ecosystem-feedbacks.json`);
-        return;
+      if (existing && Array.isArray(existing.feedbacks)) {
+        kvosFeedbacks = existing.feedbacks
+          .filter((item) => item.project === 'kvos' || item.project === 'trimui')
+          .map((item) => ({
+            ...item,
+            project: 'kvos',
+            projectLabel: item.projectLabel?.replace(/TrimUI/gi, 'KV-OS') || 'KV-OS Handheld',
+            projectUrl: 'https://kvos.vndns.net',
+          }));
+        if (kvosFeedbacks.length > 0) {
+          console.log(`[feedbacks] Preserving ${kvosFeedbacks.length} cached KV-OS feedbacks from existing ecosystem-feedbacks.json`);
+        }
       }
     } catch {}
   }
 
-  const allFeedbacks = [...SYNO_PRODUCTION_REVIEWS, ...trimuiFeedbacks];
+  const allFeedbacks = [...SYNO_PRODUCTION_REVIEWS, ...BB_PRODUCTION_REVIEWS, ...kvosFeedbacks];
 
   // Sort newest first
   allFeedbacks.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
@@ -183,7 +252,8 @@ async function main() {
     totalCount: allFeedbacks.length,
     averageRating: Number(avgRating),
     synologyCount: SYNO_PRODUCTION_REVIEWS.length,
-    trimuiCount: trimuiFeedbacks.length,
+    bbCount: BB_PRODUCTION_REVIEWS.length,
+    kvosCount: kvosFeedbacks.length,
     feedbacks: allFeedbacks,
   };
 

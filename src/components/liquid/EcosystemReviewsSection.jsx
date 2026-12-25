@@ -11,6 +11,7 @@ import {
   X,
   Server,
   Gamepad2,
+  Smartphone,
   Activity,
 } from 'lucide-react';
 import FEEDBACKS_DATA from '../../data/ecosystem-feedbacks.json';
@@ -42,7 +43,7 @@ const formatDateLabel = (dateStr) => {
 
 export default function EcosystemReviewsSection({ tab }) {
   const [feed, setFeed] = useState(FEEDBACKS_DATA.feedbacks || []);
-  const [filter, setFilter] = useState('all'); // 'all' | 'synology' | 'trimui'
+  const [filter, setFilter] = useState('all'); // 'all' | 'synology' | 'kvos' | 'bb'
   const [activeReviewId, setActiveReviewId] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [isLiveOnline, setIsLiveOnline] = useState(false);
@@ -50,7 +51,7 @@ export default function EcosystemReviewsSection({ tab }) {
   const [hoveredCardIdx, setHoveredCardIdx] = useState(null);
   const [newComment, setNewComment] = useState({
     name: '',
-    project: 'trimui',
+    project: 'kvos',
     comment: '',
     rating: 5,
   });
@@ -60,7 +61,7 @@ export default function EcosystemReviewsSection({ tab }) {
   // Proactively check live API status
   useEffect(() => {
     let isMounted = true;
-    fetch('https://trimui.vndns.net/api/v1/feedback?summary=true')
+    fetch('https://kvos.vndns.net/api/v1/feedback?summary=true')
       .then((res) => {
         if (res.ok && isMounted) setIsLiveOnline(true);
       })
@@ -92,18 +93,24 @@ export default function EcosystemReviewsSection({ tab }) {
   }, [streamItems.length]);
 
   const synoCount = feed.filter((f) => f.project === 'synology').length;
-  const trimuiCount = feed.filter((f) => f.project === 'trimui').length;
+  const kvosCount = feed.filter((f) => f.project === 'kvos' || f.project === 'trimui').length;
+  const bbCount = feed.filter((f) => f.project === 'bb').length;
 
   const handleSubmitReview = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
 
     try {
-      await fetch('https://trimui.vndns.net/api/v1/feedback', {
+      await fetch('https://kvos.vndns.net/api/v1/feedback', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          appId: newComment.project === 'synology' ? 'kv-synology' : 'kv-tube',
+          appId:
+            newComment.project === 'synology'
+              ? 'kv-synology'
+              : newComment.project === 'bb'
+              ? 'kv-bb-store'
+              : 'kv-tube',
           authorName: newComment.name || 'Anonymous User',
           rating: Number(newComment.rating),
           category: 'review',
@@ -117,17 +124,31 @@ export default function EcosystemReviewsSection({ tab }) {
         projectLabel:
           newComment.project === 'synology'
             ? 'Synology Package Hub'
-            : 'TrimUI Smart Pro',
+            : newComment.project === 'bb'
+            ? 'KV-BB BlackBerry 10'
+            : 'KV-OS Handheld',
         projectUrl:
           newComment.project === 'synology'
             ? 'https://syno.vndns.net'
-            : 'https://trimui.vndns.net',
-        appId: newComment.project === 'synology' ? 'syno-hub' : 'trimui-os',
+            : newComment.project === 'bb'
+            ? 'https://bb.vndns.net'
+            : 'https://kvos.vndns.net',
+        appId:
+          newComment.project === 'synology'
+            ? 'syno-hub'
+            : newComment.project === 'bb'
+            ? 'kv-bb-store'
+            : 'kvos',
         authorName: newComment.name || 'Community Tester',
         role: 'Verified Feedback',
         rating: Number(newComment.rating),
         category: 'review',
-        tag: newComment.project === 'synology' ? 'SYNO-HUB' : 'TRIMUI-OS',
+        tag:
+          newComment.project === 'synology'
+            ? 'SYNO-HUB'
+            : newComment.project === 'bb'
+            ? 'KV-BB'
+            : 'KV-OS',
         comment: newComment.comment,
         createdAt: new Date().toISOString(),
       };
@@ -137,7 +158,7 @@ export default function EcosystemReviewsSection({ tab }) {
       setTimeout(() => {
         setIsModalOpen(false);
         setSubmittedMsg('');
-        setNewComment({ name: '', project: 'trimui', comment: '', rating: 5 });
+        setNewComment({ name: '', project: 'kvos', comment: '', rating: 5 });
       }, 1500);
     } finally {
       setIsSubmitting(false);
@@ -192,12 +213,12 @@ export default function EcosystemReviewsSection({ tab }) {
                   </a>{' '}
                   {DYNAMIC_COPY.reviews.subtitleMid}{' '}
                   <a
-                    href="https://trimui.vndns.net"
+                    href="https://kvos.vndns.net"
                     target="_blank"
                     rel="noreferrer"
                     className="text-white hover:text-emerald-400 transition-colors font-mono underline underline-offset-4"
                   >
-                    trimui.vndns.net
+                    kvos.vndns.net
                   </a>{' '}
                   {DYNAMIC_COPY.reviews.subtitleTail}
                 </p>
@@ -216,13 +237,24 @@ export default function EcosystemReviewsSection({ tab }) {
                   </a>
 
                   <a
-                    href="https://trimui.vndns.net"
+                    href="https://kvos.vndns.net"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="liquid-glass rounded-full px-5 py-2.5 text-xs font-mono font-medium text-white hover:bg-white/10 transition-all border border-white/15 hover:border-white/30 flex items-center gap-2 shadow-lg cursor-pointer hover:scale-105 active:scale-95"
                   >
                     <Gamepad2 size={13} className="text-emerald-400" />
-                    <span>Explore TrimUI</span>
+                    <span>Explore KV-OS</span>
+                    <ArrowUpRight size={12} className="opacity-60" />
+                  </a>
+
+                  <a
+                    href="https://bb.vndns.net"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="liquid-glass rounded-full px-5 py-2.5 text-xs font-mono font-medium text-white hover:bg-white/10 transition-all border border-white/15 hover:border-white/30 flex items-center gap-2 shadow-lg cursor-pointer hover:scale-105 active:scale-95"
+                  >
+                    <Smartphone size={13} className="text-sky-400" />
+                    <span>Launch KV-BB</span>
                     <ArrowUpRight size={12} className="opacity-60" />
                   </a>
                 </div>
@@ -308,15 +340,26 @@ export default function EcosystemReviewsSection({ tab }) {
                   <span className="text-[10px] opacity-60">({synoCount})</span>
                 </button>
                 <button
-                  onClick={() => setFilter('trimui')}
+                  onClick={() => setFilter('kvos')}
                   className={`px-3 py-1 rounded-full text-xs font-mono transition-all cursor-pointer flex items-center gap-1.5 ${
-                    filter === 'trimui'
+                    filter === 'kvos'
                       ? 'bg-white text-black font-semibold shadow-sm'
                       : 'text-white/60 hover:text-white'
                   }`}
                 >
-                  <span>trimui.vndns.net</span>
-                  <span className="text-[10px] opacity-60">({trimuiCount})</span>
+                  <span>kvos.vndns.net</span>
+                  <span className="text-[10px] opacity-60">({kvosCount})</span>
+                </button>
+                <button
+                  onClick={() => setFilter('bb')}
+                  className={`px-3 py-1 rounded-full text-xs font-mono transition-all cursor-pointer flex items-center gap-1.5 ${
+                    filter === 'bb'
+                      ? 'bg-white text-black font-semibold shadow-sm'
+                      : 'text-white/60 hover:text-white'
+                  }`}
+                >
+                  <span>bb.vndns.net</span>
+                  <span className="text-[10px] opacity-60">({bbCount})</span>
                 </button>
               </div>
 
@@ -514,7 +557,7 @@ export default function EcosystemReviewsSection({ tab }) {
 
               <h3 className="text-lg sm:text-xl font-display font-bold mb-1 text-white">Gửi nhận xét / Post Review</h3>
               <p className="text-xs text-white/60 mb-5 font-mono">
-                Nhận xét thực tế cho hệ sinh thái Synology Hub hoặc TrimUI Smart Pro.
+                Nhận xét thực tế cho hệ sinh thái Synology Hub, KV-OS hoặc KV-BB BlackBerry 10.
               </p>
 
               {submittedMsg ? (
@@ -534,8 +577,11 @@ export default function EcosystemReviewsSection({ tab }) {
                       }
                       className="w-full px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/15 text-xs text-white focus:outline-none focus:border-white/40 font-mono"
                     >
-                      <option value="trimui" className="bg-[#111417]">
-                        🎮 TrimUI Smart Pro &amp; OTA Store (trimui.vndns.net)
+                      <option value="kvos" className="bg-[#111417]">
+                        🎮 KV-OS Handheld &amp; OTA Store (kvos.vndns.net)
+                      </option>
+                      <option value="bb" className="bg-[#111417]">
+                        📱 KV-BB BlackBerry 10 Ecosystem (bb.vndns.net)
                       </option>
                       <option value="synology" className="bg-[#111417]">
                         🕹️ Synology Hub &amp; Package Center (syno.vndns.net)

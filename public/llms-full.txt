@@ -17,7 +17,8 @@ Vo Nguyen Dang Khoa (Khoa Vo) is a hybrid Creative Leader and Systems/Full-Stack
 - **LinkedIn:** https://www.linkedin.com/in/khoa-vo-76291236/
 - **GitHub:** https://github.com/vndangkhoa
 - **Synology Package Center:** https://syno.vndns.net/
-- **KV-TrimUI App Store:** https://trimui.vndns.net/
+- **KV-OS Handheld App Store:** https://kvos.vndns.net/
+- **KV-BB BlackBerry 10 Store:** https://bb.vndns.net/
 - **Creative Portfolio Archives:** https://portfolio.khoavo.vndns.net/
 
 ---
@@ -76,7 +77,13 @@ Vo Nguyen Dang Khoa (Khoa Vo) is a hybrid Creative Leader and Systems/Full-Stack
 
 ## Key Software Projects & Deployments
 
-### 1. KV-TrimUI Handheld OS & 18-App Ecosystem (`trimui.vndns.net`)
+### 0. KV-BB BlackBerry 10 Ecosystem (`bb.vndns.net`)
+- **Role:** Creator & Lead Systems Architect
+- **Tech:** Node.js 22 Store & Bridge Gateway, Go 1.25/1.26 multi-user daemons, Android 4.3 (`API 18` / `DEX 035`), Kubernetes (K3s), RFC 6238 TOTP 2FA / WAF, BLA `bla-agents@3.8.3` Counter-REA hardening.
+- **GitHub:** https://github.com/vndangkhoa/kv-bb · **Admin:** https://admin.bb.vndns.net
+- **Overview:** Revives the BlackBerry Classic Q20 & Passport with 158 hardware-tuned BB10 apps (`720×720` OLED square UI, QWERTY shortcuts, BlackBerry Hub), flagship messaging bridges (`KV Zalo v1.9.27` with `<200ms` WS push & ECDH-P256 E2EE, `KV Messenger v0.1.29`, `KV WhatsApp Beta`), and self-hosted media/TLS bridging.
+
+### 1. KV-OS / KV-TrimUI Handheld OS & 18-App Ecosystem (`kvos.vndns.net`)
 - **Role:** Creator & Lead Systems Architect
 - **Tech:** Rust 1.85+ (`/dev/fb0` 60 FPS mmap), Next.js 15, Dual-Arch Static Musl (`aarch64` & `armv7l`), MPV GPU, ALSA Direct PCM (`hw:0,0`).
 - **GitHub:** https://github.com/vndangkhoa/kv-trimui

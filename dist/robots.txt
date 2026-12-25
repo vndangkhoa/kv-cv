@@ -38,4 +38,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://khoavo.myds.me/sitemap.xml
+Sitemap: https://cv.khoavo.vndns.net/sitemap.xml

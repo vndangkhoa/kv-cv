@@ -11,7 +11,7 @@ const BOOT_SEQUENCE = [
   'MOUNTING ROOT FILE SYSTEM (/dev/nvme0n1p2)... [OK]',
   'CHECKING CRYPTOGRAPHIC LICENSES (Ed25519)... [PASS]',
   'VERIFYING GPG SUPPLY CHAIN ATTESTATIONS... [PASS]',
-  'CONNECTING TELEMETRY (syno.vndns.net & trimui.vndns.net)... [ESTABLISHED]',
+  'CONNECTING TELEMETRY (syno.vndns.net, kvos.vndns.net & bb.vndns.net)... [ESTABLISHED]',
   'SESSION READY. ZERO-TRUST ENVIRONMENT SECURED.',
 ];
 
@@ -36,14 +36,14 @@ function resolveCommand(rawCmd, triggerPdf) {
       [
         'KHOA.VO OS v2.4 (x86_64-musl) — COMMAND DIRECTORY',
         '─────────────────────────────────────────────────────────────────────────────',
-        '  status            Inspect live latency & health of syno & trimui nodes',
+        '  status            Inspect live latency & health of syno, kvos & bb nodes',
         '  projects          List shipped production applications & architecture',
         '  skills            Systems, security, and low-level development capabilities',
         '  reviews           Read real user feedback from production servers',
         '  cv                Open interactive printable high-resolution PDF CV',
         '  about / whoami    Engineering background & systems manifesto',
         '  experience        Career chronology (Phibious, P&G SEA, KV Labs)',
-        '  ping <node>       Simulate ICMP ping to syno or trimui node',
+        '  ping <node>       Simulate ICMP ping to syno, kvos, or bb node',
         '  ls                List files in virtual filesystem directory',
         '  cat <file>        Inspect file (e.g. "cat cv.pdf", "cat about.txt")',
         '  contact           Email, telephone, GitHub, and Forgejo endpoints',
@@ -62,7 +62,8 @@ function resolveCommand(rawCmd, triggerPdf) {
         '│ NODE / HOST        │ STATUS    │ LATENCY │ ARCHITECTURE & ROLE            │',
         '├────────────────────┼───────────┼─────────┼────────────────────────────────┤',
         '│ syno.vndns.net     │ ONLINE ●  │ 28 ms   │ Synology DSM 7.2 / SPK Hub     │',
-        '│ trimui.vndns.net   │ ONLINE ●  │ 32 ms   │ TrimUI Smart Pro OS & OTA Store│',
+        '│ kvos.vndns.net     │ ONLINE ●  │ 32 ms   │ KV-OS Handheld & OTA Store     │',
+        '│ bb.vndns.net       │ ONLINE ●  │ 26 ms   │ BlackBerry 10 Store & K3s Chat │',
         '│ git.khoavo.vndns   │ ONLINE ●  │ 22 ms   │ Forgejo Self-Hosted Git Mirror │',
         '└────────────────────┴───────────┴─────────┴────────────────────────────────┘',
         'Zero-trust Cloudflare tunnels active • 0 WAN ports exposed • SSL A+ Grade',
@@ -79,28 +80,40 @@ function resolveCommand(rawCmd, triggerPdf) {
           '--- syno.vndns.net ping statistics ---',
           '3 packets transmitted, 3 received, 0% packet loss, time 2002ms, rtt avg 28.1 ms',
         ].join('\n');
-      } else if (target.includes('trimui')) {
+      } else if (target.includes('kvos') || target.includes('trimui')) {
         return [
-          'PING trimui.vndns.net (103.179.186.x) 56(84) bytes of telemetry data.',
-          '64 bytes from trimui.vndns.net: icmp_seq=1 ttl=56 time=32.1 ms',
-          '64 bytes from trimui.vndns.net: icmp_seq=2 ttl=56 time=31.8 ms',
-          '64 bytes from trimui.vndns.net: icmp_seq=3 ttl=56 time=32.0 ms',
-          '--- trimui.vndns.net ping statistics ---',
+          'PING kvos.vndns.net (103.179.186.x) 56(84) bytes of telemetry data.',
+          '64 bytes from kvos.vndns.net: icmp_seq=1 ttl=56 time=32.1 ms',
+          '64 bytes from kvos.vndns.net: icmp_seq=2 ttl=56 time=31.8 ms',
+          '64 bytes from kvos.vndns.net: icmp_seq=3 ttl=56 time=32.0 ms',
+          '--- kvos.vndns.net ping statistics ---',
           '3 packets transmitted, 3 received, 0% packet loss, time 2003ms, rtt avg 31.9 ms',
         ].join('\n');
+      } else if (target.includes('bb')) {
+        return [
+          'PING bb.vndns.net (103.179.186.x) 56(84) bytes of telemetry data.',
+          '64 bytes from bb.vndns.net: icmp_seq=1 ttl=56 time=26.2 ms',
+          '64 bytes from bb.vndns.net: icmp_seq=2 ttl=56 time=25.8 ms',
+          '64 bytes from bb.vndns.net: icmp_seq=3 ttl=56 time=26.0 ms',
+          '--- bb.vndns.net ping statistics ---',
+          '3 packets transmitted, 3 received, 0% packet loss, time 2001ms, rtt avg 26.0 ms',
+        ].join('\n');
       }
-      return `ping: unknown host "${target}". Usage: "ping syno" or "ping trimui"`;
+      return `ping: unknown host "${target}". Usage: "ping syno", "ping kvos", or "ping bb"`;
     },
 
     projects: () =>
       [
         'SHIPPED PRODUCTION APPS & SYSTEMS:',
         '─────────────────────────────────────────────────────────────────────────────',
+        '  • kv-bb          Node.js 22, Go 1.26, Android API 18, K3s, TOTP 2FA / WAF',
+        '                   158 BlackBerry 10 apps + Zalo/Messenger/WhatsApp bridges (bb.vndns.net).',
+        '',
         '  • kv-synology    Next.js 15, React 19, TypeScript, 42 AI MCP Tools',
         '                   Synology DSM Web Manager with QuickConnect resolver & AI agents.',
         '',
         '  • kv-trimui      Rust 1.85+, Static Musl, Linux Evdev, /dev/fb0',
-        '                   Embedded OS for TrimUI Smart Pro (60 FPS MPV, <900KB RAM engine).',
+        '                   KV-OS Handheld suite (60 FPS MPV, <900KB RAM, kvos.vndns.net).',
         '',
         '  • ola            Go, React 18, Dynamic Watermarking, P2P WebSockets',
         '                   Forensic anti-leak DRM video platform with screen-blanking traps.',
@@ -178,7 +191,7 @@ function resolveCommand(rawCmd, triggerPdf) {
     ls: () =>
       [
         'about.txt       skills.json     projects.md     reviews.log',
-        'cv.pdf          security.log    synology.spk    trimui_a133.elf',
+        'cv.pdf          security.log    synology.spk    trimui_a133.elf kvbb_q20.bar',
       ].join('\n'),
 
     cat: () => {
@@ -502,7 +515,9 @@ export default function EasterEgg({ open, onClose }) {
                         <span className="text-white/40 w-24 shrink-0">Nodes:</span>
                         <span className="text-emerald-400 font-semibold">syno.vndns.net</span>
                         <span className="text-white/30">&bull;</span>
-                        <span className="text-cyan-400 font-semibold">trimui.vndns.net</span>
+                        <span className="text-cyan-400 font-semibold">kvos.vndns.net</span>
+                        <span className="text-white/30">&bull;</span>
+                        <span className="text-sky-400 font-semibold">bb.vndns.net</span>
                       </div>
                       <div className="flex items-center gap-2">
                         <span className="text-white/40 w-24 shrink-0">Uptime:</span>

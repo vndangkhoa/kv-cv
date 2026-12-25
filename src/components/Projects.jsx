@@ -12,7 +12,7 @@ import { usePortfolioPosts, transformToProject } from '../hooks/usePortfolioPost
 import { useForgejoRepos } from '../hooks/useForgejoRepos';
 import { DYNAMIC_COPY } from '../data/dynamicCopy';
 
-const HIGHLIGHT_REPOS = ['kv-synology', 'vietc', 'kv-file'];
+const HIGHLIGHT_REPOS = ['kv-bb', 'kv-synology', 'vietc', 'kv-file'];
 
 const LANGUAGE_COLORS = {
   JavaScript: '#f7df1e',

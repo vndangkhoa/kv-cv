@@ -14,11 +14,12 @@ For a detailed profile including deep project case studies, system architecture,
 - **LinkedIn:** https://www.linkedin.com/in/khoa-vo-76291236/
 - **GitHub:** https://github.com/vndangkhoa
 - **Synology Package Hub:** https://syno.vndns.net/
-- **TrimUI App Store:** https://trimui.vndns.net/
+- **KV-OS App Store:** https://kvos.vndns.net/
+- **KV-BB BlackBerry 10 Store:** https://bb.vndns.net/
 
 ## Quick Profile Overview
 - **Creative Leadership (9+ years):** AI Creative Lead @ Phibious (automated AI video pipelines, 60% production gain), eCommerce Design Lead @ Procter & Gamble (P&G Hair Care category across SEA).
-- **Engineering & Systems (2+ years intensive):** 18+ deployed applications. Creator of KV Synology Community Package Center with GPG signing; builder of `kv-synology` (Next.js 15, React 19, 42 AI MCP tools); developer of `mouse-me` (Rust with Slint GUI) and `Viet+` (native Rust Vietnamese IME for Linux).
+- **Engineering & Systems (2+ years intensive):** 18+ deployed applications. Creator of KV-BB (`bb.vndns.net` — 158 BlackBerry 10 apps + Zalo/Messenger/WhatsApp Go daemons on K3s), KV-OS (`kvos.vndns.net` — 18 handheld Linux apps), KV Synology Community Package Center with GPG signing; builder of `kv-synology` (Next.js 15, React 19, 42 AI MCP tools); developer of `mouse-me` (Rust with Slint GUI) and `Viet+` (native Rust Vietnamese IME for Linux).
 - **Key Skills:** Generative AI (ComfyUI, Stable Diffusion, FLUX, LoRA), TypeScript, React, Next.js, Go, Rust, Python, Docker, Nginx, Linux, Model Context Protocol (MCP).
 
 ## Links & Resources

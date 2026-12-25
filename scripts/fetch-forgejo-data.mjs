@@ -20,6 +20,7 @@ async function fetchRepos() {
   const data = await res.json();
 
   const FALLBACK_DESCRIPTIONS = {
+    'kv-bb': "KV-BB BlackBerry 10 Ecosystem (bb.vndns.net) — 158 hardware-tuned BB10 apps, Node.js 22 Store & Bridge Gateway, isolated Go 1.25/1.26 Zalo, Messenger & WhatsApp daemons on K3s, and TOTP 2FA WAF Admin Console (admin.bb.vndns.net).",
     'SlopMonster': "AI Output Linter & Multi-Model Cleanse Workflow — Zero-dependency Python checker and agent skill scoring writing across 5 failure categories.",
     'kv-cv': "Portfolio v2 — React + Vite scrolly video (scrub human_head_turn.mp4), dual Creative/IT personas, glass-morphism, CRT terminal, and one-tap PDF CV export.",
     'kv-netflix': "StreamFlow — Kotlin Multiplatform Android TV + Web app with trailers, custom playlists, PWA, and offline download queue.",
@@ -44,7 +45,10 @@ async function fetchRepos() {
       if (!desc || desc.trim().length < 15) {
         // still empty after fallback -> keep as is
       }
-      // Special override for kv-synology to keep rich detail
+      // Special override for kv-bb & kv-synology to keep rich detail
+      if (r.name === 'kv-bb') {
+        desc = "KV-BB BlackBerry 10 Ecosystem (bb.vndns.net) — 158 hardware-tuned BB10 apps (API 18 / DEX 035), Node.js 22 Gateway, Go 1.25/1.26 Zalo, Messenger & WhatsApp daemons on K3s, and RFC 6238 TOTP 2FA WAF Console.";
+      }
       if (r.name === 'kv-synology') {
         desc = "Synology DSM Web Manager & AI MCP Hub — Next.js 15, React 19, QuickConnect resolver, services controller (SMB, NFS, SSH, WebDAV), and 42 AI MCP tools";
       }
@@ -71,7 +75,7 @@ async function fetchRepos() {
     })
     .filter(r => r.name !== 'vndangkhoa'); // hide profile README from projects grid
 
-  const HIGHLIGHT_REPOS = ['kv-synology', 'vietc', 'kv-file'];
+  const HIGHLIGHT_REPOS = ['kv-bb', 'kv-synology', 'vietc', 'kv-file'];
   return fetched.sort((a, b) => {
     const aIndex = HIGHLIGHT_REPOS.indexOf(a.name);
     const bIndex = HIGHLIGHT_REPOS.indexOf(b.name);

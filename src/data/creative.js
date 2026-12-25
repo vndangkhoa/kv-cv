@@ -20,6 +20,15 @@ export const CREATIVE_DATA = {
       year: "2026"
     },
     {
+      id: 11,
+      title: "KV-BB – Reviving BlackBerry Classic Q20 (158 Apps)",
+      category: "Product & Ecosystem Design",
+      image: "https://portfolio.khoavo.vndns.net/wp-content/uploads/2026/12/01_kvbb_storefront_hero_v2.png",
+      description: "Complete OLED 720×720 square UI language, QWERTY ergonomics, and self-hosted app store reviving the 2014 BlackBerry Classic Q20 & Passport with KV Zalo, KV Messenger, KV WhatsApp Beta, and 158 BB10-ready apps.",
+      link: "https://bb.vndns.net",
+      year: "2026"
+    },
+    {
       id: 2,
       title: "The Language of Poetry & Literature",
       category: "AI Generated Art",
@@ -39,11 +48,11 @@ export const CREATIVE_DATA = {
     },
     {
       id: 4,
-      title: "KV-TrimUI – Handheld OS & 18-App Ecosystem",
+      title: "KV-OS – Handheld OS & 18-App Ecosystem",
       category: "Embedded OS & UI Design",
       image: "https://portfolio.khoavo.vndns.net/wp-content/uploads/2025/08/537657171_24322581567428756_3673426611845520713_n.jpg",
       description: "Complete open-source software ecosystem of 18 native Rust (/dev/fb0 60 FPS) and Next.js 15 hybrid apps for TrimUI Smart Pro S, Pro, and Brick across 6 OS distributions with a 1-Click Web Installer.",
-      link: "https://trimui.vndns.net",
+      link: "https://kvos.vndns.net",
       year: "2026"
     },
     {

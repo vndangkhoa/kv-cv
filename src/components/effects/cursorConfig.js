@@ -734,7 +734,7 @@ export const SECTION_SCROLL_CURSORS = [
         snapTime: 1160,
         dimensionTag: 'LEAD · NODES & CTA ↖',
         marqueeStyle: 'dashed',
-        typingText: 'bind([syno.vndns.net, trimui.vndns.net])',
+        typingText: 'bind([syno.vndns.net, kvos.vndns.net, bb.vndns.net])',
       },
       {
         id: 'scroll-reviews-status',
@@ -776,7 +776,7 @@ export const SECTION_SCROLL_CURSORS = [
         snapTime: 1180,
         dimensionTag: 'DOCK · STREAM FILTERS ↙',
         marqueeStyle: 'solid',
-        typingText: '<StreamFilters nodes={["syno","trimui"]} />',
+        typingText: '<StreamFilters nodes={["syno","kvos","bb"]} />',
       },
       {
         id: 'scroll-reviews-archframe',

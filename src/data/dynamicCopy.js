@@ -8,7 +8,7 @@
  *
  * All variants remain 100% grounded in Vo Nguyen Dang Khoa's verified portfolio
  * (P&G SEA, Phibious, RMIT Honors, ComfyUI/FLUX.1, Rust, Go, Next.js 15,
- * Synology DSM SPK Hub, TrimUI Smart Pro OS).
+ * Synology DSM SPK Hub, KV-OS Handheld, KV-BB BlackBerry 10).
  */
 
 const VARIANT_COUNT = 5;
@@ -168,7 +168,7 @@ const HERO_VARIANTS = {
       titleAccent: 'Native Linux Engines',
       titleTrail: '.',
       subtitle:
-        'Creator of the Synology Community Hub (syno.vndns.net) and TrimUI Smart Pro OS suite (trimui.vndns.net)—shipping resilient software from bare-metal handhelds to cloud clusters.',
+        'Creator of the Synology Community Hub (syno.vndns.net), KV-OS handheld suite (kvos.vndns.net), and KV-BB BlackBerry 10 ecosystem (bb.vndns.net)—shipping resilient software from legacy Q20 phones to K3s clusters.',
       ctaPrimary: 'Creative & AI CV (8p PDF)',
       ctaSecondary: 'Download Systems CV (6p PDF)',
       ctaExplore: 'Audit Architecture ↓',
@@ -245,7 +245,7 @@ const ABOUT_VARIANTS = {
     {
       titleLead: 'Autonomous infrastructure and native apps',
       titleAccent: 'shipped to thousands of devices.',
-      bio: 'Powering live OTA stores and package hubs across syno.vndns.net and trimui.vndns.net, Khoa Vo’s software stack is battle-tested daily by self-hosters, developers, and retro-handheld communities.',
+      bio: 'Powering live OTA stores across syno.vndns.net, kvos.vndns.net, and bb.vndns.net, Khoa Vo’s software stack is battle-tested daily by self-hosters, retro-handheld players, and BlackBerry 10 communities.',
       cursorCmd: '<h2>Autonomous Infra × Live OTA Nodes</h2>',
     },
   ],
@@ -380,8 +380,8 @@ const REVIEWS_VARIANTS = [
     titleAccent: 'reach',
     titleTrail: 'with every deploy.',
     subtitleLead: 'Real feedback streamed directly from production users across',
-    subtitleMid: '(Synology DSM Package Hub) and',
-    subtitleTail: '(TrimUI Smart Pro OS & OTA Store).',
+    subtitleMid: '(Synology Hub),',
+    subtitleTail: '(KV-OS Handheld & OTA Store), and bb.vndns.net (158 BlackBerry 10 apps).',
     cursorCmd: '<h2>Expanding reach per deploy</h2>',
   },
   {
@@ -400,8 +400,8 @@ const REVIEWS_VARIANTS = [
     titleAccent: 'builders',
     titleTrail: 'on live hardware.',
     subtitleLead: 'Continuous user reports and 5-star deployment logs collected across',
-    subtitleMid: '(DSM 7 SPK Ecosystem) and',
-    subtitleTail: '(TrimUI Smart Pro Linux Suite).',
+    subtitleMid: '(DSM 7 SPK Ecosystem),',
+    subtitleTail: '(KV-OS Linux Suite), and bb.vndns.net (BlackBerry Classic Q20).',
     cursorCmd: '<h2>Validated on live hardware</h2>',
   },
   {
@@ -420,8 +420,8 @@ const REVIEWS_VARIANTS = [
     titleAccent: 'telemetry',
     titleTrail: 'from active nodes.',
     subtitleLead: 'Field-tested daily across thousands of installs on',
-    subtitleMid: '(Synology Package Center) and',
-    subtitleTail: '(TrimUI OTA Hub).',
+    subtitleMid: '(Synology Package Center),',
+    subtitleTail: '(KV-OS OTA Hub), and bb.vndns.net (BB10 Store & K3s Bridges).',
     cursorCmd: '<h2>Continuous node telemetry</h2>',
   },
 ];
@@ -598,7 +598,7 @@ const CONTACT_VARIANTS = {
       footerTitleLead: 'Hardened infrastructure,',
       footerTitleAccent: 'shipped clean',
       footerBio:
-        'Vo Nguyen Dang Khoa • Powering live OTA ecosystems across syno.vndns.net and trimui.vndns.net with automated CI/CD and telemetry.',
+        'Vo Nguyen Dang Khoa • Powering live OTA ecosystems across syno.vndns.net, kvos.vndns.net, and bb.vndns.net with automated CI/CD and telemetry.',
     },
     {
       subtitle:

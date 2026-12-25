@@ -120,8 +120,8 @@ export const PAGE1_CREATIVE = {
     },
     {
       n: "03",
-      title: "KV-TrimUI Handheld OS & App Ecosystem",
-      desc: "Open-source suite of 18 native Rust (/dev/fb0 60 FPS) & Next.js 15 hybrid apps for TrimUI Smart Pro S, Pro & Brick across 6 OS distros with 1-Click Web Installer (trimui.vndns.net).",
+      title: "KV-OS Handheld OS & App Ecosystem",
+      desc: "Open-source suite of 18 native Rust (/dev/fb0 60 FPS) & Next.js 15 hybrid apps for TrimUI Smart Pro S, Pro & Brick across 6 OS distros with 1-Click Web Installer (kvos.vndns.net).",
       tech: "Rust 1.85 • Dual-Arch Musl • MPV GPU • ALSA Hi-Fi",
     },
     {
@@ -207,7 +207,9 @@ export const PAGE2_IT = {
     },
   ],
   endpoints: [
+    { url: "https://bb.vndns.net", desc: "KV-BB BlackBerry 10 Store (158 Apps + K3s Chat)" },
     { url: "https://syno.vndns.net", desc: "Synology Package Center Source" },
+    { url: "https://kvos.vndns.net", desc: "KV-OS Handheld App Store & Web Flasher" },
     { url: "github.com/vndangkhoa/vietc", desc: "Rust Linux IME (60+ Stars, Wayland/X11)" },
     { url: "github.com/vndangkhoa/kv-synology", desc: "Next.js 15 + React 19 DSM Control Plane" },
   ],
@@ -306,13 +308,13 @@ export const PAGE3_TRIMUI = {
     roleSecondary: "Handheld Linux & Rust Engine Lead",
     subtitle: "Linux Framebuffer (/dev/fb0)  •  Dual-Arch Static Musl  •  6 Handheld OS Distros  •  MPV & ALSA Hi-Fi",
     repo: "github.com/vndangkhoa/kv-trimui",
-    store: "trimui.vndns.net",
+    store: "kvos.vndns.net",
     github: "github.com/vndangkhoa",
     email: "vonguyendangkhoa@gmail.com",
     phone: "0398300340",
     location: "Ho Chi Minh City, VN",
     summary:
-      "Creator and lead systems architect of KV-TrimUI (trimui.vndns.net)—the complete open-source native software ecosystem and 18-application suite for TrimUI handheld consoles (Smart Pro S TG5050 Allwinner A523 Octa-Core, Smart Pro TG5040 A133P, Brick Pro/Brick). Engineered a Dual-Engine Architecture combining a 100% pure Rust 60 FPS direct framebuffer engine (/dev/fb0 mmap, <900KB–5MB RAM) with lightweight Next.js 15 + dual-arch static Musl daemons (aarch64 & armv7l, <15MB RAM), turnkey packagers across all 6 major OS distributions (Stock OS, SpruceOS, Knulli, NextUI, NXRedux, GammaOS), and a 1-Click Web Installer & dual-mirror OTA distribution network.",
+      "Creator and lead systems architect of KV-OS / KV-TrimUI (kvos.vndns.net)—the complete open-source native software ecosystem and 18-application suite for TrimUI handheld consoles (Smart Pro S TG5050 Allwinner A523 Octa-Core, Smart Pro TG5040 A133P, Brick Pro/Brick). Engineered a Dual-Engine Architecture combining a 100% pure Rust 60 FPS direct framebuffer engine (/dev/fb0 mmap, <900KB–5MB RAM) with lightweight Next.js 15 + dual-arch static Musl daemons (aarch64 & armv7l, <15MB RAM), turnkey packagers across all 6 major OS distributions (Stock OS, SpruceOS, Knulli, NextUI, NXRedux, GammaOS), and a 1-Click Web Installer & dual-mirror OTA distribution network.",
   },
   metrics: [
     { value: "18 Apps", label: "Production Handheld Suite", sub: "Tube, Tidal, Netflix, TV, Radio, Play, Chat" },
@@ -353,9 +355,9 @@ export const PAGE3_TRIMUI = {
     },
   ],
   endpoints: [
-    { url: "https://trimui.vndns.net", desc: "Official App Store & 1-Click Web Installer (/installer)" },
+    { url: "https://kvos.vndns.net", desc: "Official App Store & 1-Click Web Installer (/installer)" },
     { url: "github.com/vndangkhoa/kv-trimui", desc: "Primary Release & Dual-Mirror MyDS Forgejo Repo" },
-    { url: "trimui.vndns.net/llms-full.txt", desc: "Developer & AI Agent Framebuffer Knowledge Hub" },
+    { url: "kvos.vndns.net/llms-full.txt", desc: "Developer & AI Agent Framebuffer Knowledge Hub" },
   ],
   handheldApps: [
     {

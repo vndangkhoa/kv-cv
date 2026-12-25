@@ -2,24 +2,28 @@
 
 > Creative Manager, AI Creative Lead, and Full-Stack Software Engineer based in Ho Chi Minh City, Vietnam. Open to work and seeking new job opportunities.
 
-For a detailed profile including deep project case studies, system architecture, and full work history, see [llms-full.txt](https://khoavo.myds.me/llms-full.txt).
+For a detailed profile including deep project case studies, system architecture, and full work history, see [llms-full.txt](https://cv.khoavo.vndns.net/llms-full.txt).
 
 ## Core Identity & Contact
 - **Full Name:** Vo Nguyen Dang Khoa (Khoa Vo)
 - **Email:** vonguyendangkhoa@gmail.com
 - **Phone:** +84 398 300 340
 - **Location:** Ho Chi Minh City, Vietnam
-- **Website:** https://khoavo.myds.me/
-- **LinkedIn:** https://www.linkedin.com/in/khoavo93/
+- **CV & Website:** https://cv.khoavo.vndns.net/
+- **Creative Portfolio:** https://portfolio.khoavo.vndns.net/
+- **LinkedIn:** https://www.linkedin.com/in/khoa-vo-76291236/
 - **GitHub:** https://github.com/vndangkhoa
-- **Synology Package Hub:** https://pkg.khoavo.myds.me/
+- **Synology Package Hub:** https://syno.vndns.net/
+- **KV-OS App Store:** https://kvos.vndns.net/
+- **KV-BB BlackBerry 10 Store:** https://bb.vndns.net/
 
 ## Quick Profile Overview
 - **Creative Leadership (9+ years):** AI Creative Lead @ Phibious (automated AI video pipelines, 60% production gain), eCommerce Design Lead @ Procter & Gamble (P&G Hair Care category across SEA).
-- **Engineering & Systems (2+ years intensive):** 18+ deployed applications. Creator of KV Synology Community Package Center with GPG signing; builder of `kv-synology` (Next.js 15, React 19, 42 AI MCP tools); developer of `mouse-me` (Rust with Slint GUI).
+- **Engineering & Systems (2+ years intensive):** 18+ deployed applications. Creator of KV-BB (`bb.vndns.net` — 158 BlackBerry 10 apps + Zalo/Messenger/WhatsApp Go daemons on K3s), KV-OS (`kvos.vndns.net` — 18 handheld Linux apps), KV Synology Community Package Center with GPG signing; builder of `kv-synology` (Next.js 15, React 19, 42 AI MCP tools); developer of `mouse-me` (Rust with Slint GUI) and `Viet+` (native Rust Vietnamese IME for Linux).
 - **Key Skills:** Generative AI (ComfyUI, Stable Diffusion, FLUX, LoRA), TypeScript, React, Next.js, Go, Rust, Python, Docker, Nginx, Linux, Model Context Protocol (MCP).
 
 ## Links & Resources
-- [Full LLM Profile & CV](https://khoavo.myds.me/llms-full.txt): Complete resume, projects, and FAQ for LLM agents.
+- [Full LLM Profile & CV](https://cv.khoavo.vndns.net/llms-full.txt): Complete resume, projects, and FAQ for LLM agents.
+- [Creative Portfolio Archives](https://portfolio.khoavo.vndns.net/): 55+ art direction, brand, and AI creative case studies.
 - [GitHub Repositories](https://github.com/vndangkhoa): Open-source projects in Go, Rust, Next.js, and Synology DSM.
-- [Live Portfolio](https://khoavo.myds.me/): Interactive WebGL/Three.js portfolio experience.
+- [Live CV & Interactive Experience](https://cv.khoavo.vndns.net/): Interactive WebGL/Three.js CV & printable ATS resumes.
